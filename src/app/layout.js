@@ -25,7 +25,7 @@ export default function RootLayout({ children }) {
       <body className="relative bg-page text-body antialiased">
         {/* Rounded "frame" like the reference: padding around the page,
             Navbar floats over the hero inside it */}
-                    <Preloader /> 
+                    {/* <Preloader />  */}
 
         <div className="relative p-3 md:p-5">
           <Navbar />

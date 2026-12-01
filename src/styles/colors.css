@@ -1,33 +1,33 @@
 /* ---------- LIGHT (default) ---------- */
 :root {
-  --c-page: #F3F1EA;
-  --c-alt: #F7F6F1;
-  --c-surface: #FFFFFF;
-  --c-gold: #B69A5A;
-  --c-gold-dark: #927A45;
-  --c-gold-text: #806B3E;
-  --c-leaf: #34483A;
-  --c-leaf-tint: #E9ECE6;
-  --c-citrus: #806B3E;
-  --c-heading: #222922;
-  --c-body: #646B63;
-  --c-line: #E5E7E1;
+  --c-page: #F6F2E8;        /* Warm Cream */
+  --c-alt: #F0EBDD;         /* slightly deeper cream for sections */
+  --c-surface: #FBF9F4;     /* Off White */
+  --c-gold: #B7954B;        /* Muted Gold */
+  --c-gold-dark: #9A7B38;
+  --c-gold-text: #86692B;   /* darker gold, readable on cream */
+  --c-leaf: #294B39;        /* Forest Green */
+  --c-leaf-tint: #E7E9DF;
+  --c-citrus: #294B39;      /* main button color */
+  --c-heading: #17251E;     /* Deep Forest Green */
+  --c-body: #4F5B53;        /* softer Charcoal Green for paragraphs */
+  --c-line: #E4DDCB;
 }
 
 /* ---------- DARK ---------- */
 [data-theme="dark"] {
-  --c-page: #171B18;
-  --c-alt: #1D231E;
-  --c-surface: #222923;
-  --c-gold: #BBA879;
-  --c-gold-dark: #9D895B;
-  --c-gold-text: #C9B98E;
-  --c-leaf: #35463A;
-  --c-leaf-tint: #2B352D;
-  --c-citrus: #9D895B;
-  --c-heading: #F0F0E9;
-  --c-body: #B6BDB4;
-  --c-line: #343D35;
+  --c-page: #17251E;
+  --c-alt: #1C2E25;
+  --c-surface: #213428;
+  --c-gold: #C4A35A;
+  --c-gold-dark: #B7954B;
+  --c-gold-text: #D3B772;
+  --c-leaf: #9DBFA9;
+  --c-leaf-tint: #243A2E;
+  --c-citrus: #2F5E46;
+  --c-heading: #F6F2E8;
+  --c-body: #C3C9BD;
+  --c-line: #32483B;
 }
 
 /* ---------- Tailwind utilities ---------- */
